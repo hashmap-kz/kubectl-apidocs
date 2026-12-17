@@ -96,7 +96,7 @@ kubectl apidocs
 
 ## Terminal Navigation Guide
 
-### 🖥️ **Keyboard Shortcuts**
+### **Keyboard Shortcuts**
 
 | **Shortcut**   | **Action**                                                           |
 |----------------|----------------------------------------------------------------------|
@@ -112,7 +112,7 @@ kubectl apidocs
 
 ---
 
-### 🚀 **Tips for Efficient Navigation**
+### **Tips for Efficient Navigation**
 
 - **Use `hjkl` for fast movement** (Vim-style navigation).
 - **`TAB` lets you quickly switch between tree-view and details (NOTE: details-view is scrollable)**.
